@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xon Bozor - Premium Erkaklar Do'koni</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+    <style>
+        /* CSS o'zgaruvchilari - ranglar */
+        :root {
+            --primary-color: #8B4513; /* Och jigarrang - asosiy rang */
+            --secondary-color: #D2691E; /* Yengilroq jigarrang */
+            --accent-color: #A0522D; /* O'rtacha jigarrang */
+            --light-color: #F5DEB3; /* Ochiq jigarrang */
+            --dark-color: #654321; /* Qorong'i jigarrang */
+            --text-color: #333333;
+            --text-light: #777777;
+            --white: #ffffff;
+            --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+
+        .logo-wrapper {
+  perspective: 1000px;
+}
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #fff;
+}
+
+/* HEADER — STATIC */
+.header {
+  background: #795c47; /* och jigarrang */
+  padding: 20px 40px;
+  color: #fff;
+}
+
+/* LOGO BOX */
+.logo-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* TOJ — HARAKATSIZ */
+.crown {
+  font-size: 32px;
+  color: #5a3e2b;
+}
+
+/* YOZUV — FAQAT TYPING */
+.typing-text {
+  font-size: 28px;
+  font-weight: 600;
+  color: #000;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 2px solid #5a3e2b;
+  width: 0;
+  animation: typing 2.5s steps(20) forwards,
+             blink 0.8s infinite;
+}
+
+/* TYPING EFFECT */
+@keyframes typing {
+  from { width: 0; }
+  to { width: 170px; }
+}
+
+/* CURSOR */
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+
+
+
+
+
+
+
+
+
+     
+
+
+
+     body {
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: #f9f9f9;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        
+        .section-title h2 {
+            font-size: 2.2rem;
+            color: var(--dark-color);
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+        
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 3px;
+            background-color: var(--primary-color);
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            background-color: var(--primary-color);
+            color: var(--white);
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+        
+        .btn:hover {
+            background-color: var(--dark-color);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+        
+        /* Sarlavha va navigatsiya */
+        header {
+            background-color: #795b45;
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        
+        
+        
+        .crown {
+            width: 30px;
+            height: 20px;
+            background-color: var(--light-color);
+            position: relative;
+            border-radius: 2px;
+        }
+        
+        .crown::before, .crown::after {
+            content: '';
+            position: absolute;
+            width: 10px;
+            height: 15px;
+            background-color: var(--light-color);
+            top: -8px;
+        }
+        
+        .crown::before {
+            left: 5px;
+            transform: rotate(-30deg);
+        }
+        
+        .crown::after {
+            right: 5px;
+            transform: rotate(30deg);
+        }
+        
+   
+       
+        
+        /* Navigatsiya menyusi */
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 600;
+            font-size: 1.05rem;
+            transition: color 0.3s ease;
+            position: relative;
+            color: white;
+        }
+        
+        nav a:hover {
+            color: #ffffff;
+        }
+        
+        nav a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary-color);
+            bottom: -5px;
+            left: 0;
+            transition: width 0.3s ease;
+        }
+        
+        nav a:hover::after {
+            width: 100%;
+        }
+        
+        .nav-icons {
+            display: flex;
+            gap: 20px;
+        }
+        
+        .nav-icons a {
+            color: var(--text-color);
+            font-size: 1.2rem;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-icons a:hover {
+            color: var(--primary-color);
+        }
+        
+        /* Hero qismi */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://telegra.ph/file/dda274bc8b7889b7631b6.jpg');
+            background-size: cover;
+            background-position: center;
+            color: var(--white);
+            padding: 100px 0;
+            text-align: center;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        
+        /* Mahsulotlar bo'limi */
+        .products {
+            padding: 80px 0;
+            background-color: var(--white);
+        }
+        
+        .product-categories {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+        
+        .category-btn {
+            padding: 10px 20px;
+            background-color: var(--light-color);
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .category-btn.active, .category-btn:hover {
+            background-color: var(--primary-color);
+            color: var(--white);
+        }
+        
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        
+        .product-card {
+            background-color: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .product-img {
+            height: 250px;
+            background-color: #f5f5f5;
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .product-info {
+            padding: 20px;
+        }
+        
+        .product-info h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            color: var(--dark-color);
+        }
+        
+        .product-info p {
+            color: var(--text-light);
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+        }
+        
+        .product-price {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .price {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+        
+        /* Xususiyatlar bo'limi */
+        .features {
+            padding: 80px 0;
+            background-color: #f5f5f5;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .feature-card {
+            background-color: var(--white);
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .feature-icon {
+            width: 70px;
+            height: 70px;
+            background-color: var(--light-color);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto 20px;
+            color: var(--primary-color);
+            font-size: 1.8rem;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--dark-color);
+            color: var(--white);
+            padding: 60px 0 30px;
+        }
+        
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-col h3 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: var(--light-color);
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-col h3::after {
+            content: '';
+            position: absolute;
+            width: 50px;
+            height: 2px;
+            background-color: var(--primary-color);
+            bottom: 0;
+            left: 0;
+        }
+        
+        .footer-col ul {
+            list-style: none;
+        }
+        
+        .footer-col ul li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-col ul li a {
+            color: #ddd;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-col ul li a:hover {
+            color: var(--light-color);
+        }
+        
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-icons a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: var(--white);
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+        }
+        
+        .social-icons a:hover {
+            background-color: var(--primary-color);
+            transform: translateY(-3px);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+        
+        /* Mobil moslashuvchanlik */
+        @media (max-width: 992px) {
+            .header-container {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            nav ul {
+                gap: 20px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            .hero h2 {
+                font-size: 2.5rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            .hero {
+                padding: 70px 0;
+            }
+            
+            .hero h2 {
+                font-size: 2rem;
+            }
+            
+            .products-grid {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            }
+            
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            nav ul {
+                gap: 15px;
+            }
+            
+            .nav-icons {
+                gap: 15px;
+            }
+            
+            .hero h2 {
+                font-size: 1.8rem;
+            }
+            
+            .product-categories {
+                gap: 10px;
+            }
+            
+            .category-btn {
+                padding: 8px 15px;
+                font-size: 0.9rem;
+            }
+        }
+
+
+
+
+
+
+
+
+
+
+
+        
+
+
+   
+
+
+/* LOGO BOX */
+.logo-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* TOJ */
+.crown {
+  font-size: 32px;
+  color: #5A3E2B; /* Jigarrang */
+}
+
+/* MATN TYPING EFFECT */
+.typing-text {
+  font-size: 30px;
+  font-weight: 800;
+  color: white;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 3px solid #553926; /* kursor */
+  width: 0;
+  animation: typing 2.7s steps(20) forwards,
+             blink 0.7s infinite;
+}
+
+/* Typing animation */
+@keyframes typing {
+  from { width: 0; }
+  to { width: 150px; } /* matn uzunligiga qarab */
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+</style>
+
+
+    </style>
+</head>
+<body>
+    <!-- Sarlavha va navigatsiya -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo-box">
+                <i class="fas fa-crown crown"></i>
+                <span class="typing-text">Xon Bozor</span>
+            </div>
+    
+            <nav>
+                <ul>
+                    <li><a href="#home">Bosh sahifa</a></li>
+                    <li><a href="#products">Mahsulotlar</a></li>
+                    <li><a href="#features">Xizmatlar</a></li>
+                    <li><a href="#about">Biz haqimizda</a></li>
+                    <li><a href="#contact">Aloqa</a></li>
+                </ul>
+            </nav>
+    
+            <div class="nav-icons">
+                <a href="#"><i class="fas fa-search"></i></a>
+                <a href="#"><i class="fas fa-user"></i></a>
+                <a href="#"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Hero qismi -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <h2>Zamonaviy Erkaklar Uchun Kiyimlar</h2>
+            <p>Xon Bozor do'konida siz eng sifatli va zamonaviy erkaklar kiyimlarini topasiz. Bizning kolleksiyamizda har qanday tadbir va kun uchun mos kiyimlar mavjud.</p>
+            <a href="#products" class="btn">Mahsulotlarni ko'rish</a>
+        </div>
+    </section>
+    
+    <!-- Mahsulotlar bo'limi -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-title">
+                <h2>Bizning Mahsulotlar</h2>
+            </div>
+            
+            <div class="product-categories">
+                <button class="category-btn active" data-category="all">Hammasi</button>
+                <button class="category-btn" data-category="suits">Kostyumlar</button>
+                <button class="category-btn" data-category="shirts">Ko'ylaklar</button>
+                <button class="category-btn" data-category="pants">Shimlar</button>
+                <button class="category-btn" data-category="shoes">Oyoq kiyim</button>
+            </div>
+           
+            <div class="products-grid">
+                <!-- Mahsulot 1 -->
+                <div class="product-card" data-category="suits">
+                    <div class="product-img" style="background-image: url('https://images.uzum.uz/cvcg675pb7f9qcni5emg/t_product_540_high.jpg');"></div>
+                    <div class="product-info">
+                        <h3>Klassik Kostyum</h3>
+                        <p>Yuqori sifatli matodan tayyorlangan, har qanday tantanali tadbir uchun mos.</p>
+                        <div class="product-price">
+                            <span class="price">850,000 so'm</span>
+                            <a href="#" class="btn">Savatga</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Mahsulot 2 -->
+                <div class="product-card" data-category="suits">
+                    <div class="product-img" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCKX59XXvHWE4TRpPkR-HX5HF0RzUMPbEJzQ&s');"></div>
+                    <div class="product-info">
+                        <h3>Oq Kostyum</h3>
+                        <p>Yozgi tantanali tadbirlar uchun zamonaviy oq kostyum.</p>
+                        <div class="product-price">
+                            <span class="price">920,000 so'm</span>
+                            <a href="#" class="btn">Savatga</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Mahsulot 3 -->
+                <div class="product-card" data-category="suits">
+                    <div class="product-img" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFg7_FjuNF9Ssye5K59Zs15r4xYkhkbnrkgQ&s');"></div>
+                    <div class="product-info">
+                        <h3>Qora Kostyum</h3>
+                        <p>Rasmiy tadbirlar uchun klassik qora rangdagi kostyum.</p>
+                        <div class="product-price">
+                            <span class="price">890,000 so'm</span>
+                            <a href="#" class="btn">Savatga</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Mahsulot 4 -->
+                <div class="product-card" data-category="shirts">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80');"></div>
+                    <div class="product-info">
+                        <h3>Oq Ofis Ko'ylagi</h3>
+                        <p>Nafas oladigan matodan tayyorlangan, ish va rasmiy tadbirlar uchun.</p>
+                        <div class="product-price">
+                            <span class="price">120,000 so'm</span>
+                            <a href="#" class="btn">Savatga</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Mahsulot 5 -->
+                <div class="product-card" data-category="shirts">
+                    <div class="product-img" style="background-image: url('https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRhhzbZzuP-V_phJ07McY7AxABboqqm6dUHTqKZC1z4pvai5jsr8EzRwCtxIN2aWAdhUctVA_opNFKZnE5-RZHLpxzireF_K96N0Q&usqp=CAc');"></div>
+                    <div class="product-info">
+                        <h3>Ko'k Ko'ylak</h3>
+                        <p>Kundalik kiyish uchun qulay va zamonaviy ko'k ko'ylak.</p>
+                        <div class="product-price">
+                            <span class="price">110,000 so'm</span>
+                            <a href="#" class="btn">Savatga</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Mahsulot 6 -->
+                <div class="product-card" data-category="shirts">
+                    <div class="product-img" style="background-image: url('https://images.uzum.uz/d2oj1ht2llnd6jujn350/original.jpg');"></div>
+                    <div class="product-info">
+                        <h3>Jigarrang Ko'ylak</h3>
+                        <p>Kuzgi mavsum uchun issiq jigarrang rangdagi ko'ylak.</p>
+                        <div class="product-price">
+                            <span class="price">135,000 so'm</span>
+                            <a href="#" class="btn">Savatga</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Mahsulot 7 -->
+                <div class="product-card" data-category="pants">
+                    <div class="product-img" style="background-image: url('https://images.unsplash.com/photo-1542272604-787c3835535d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1026&q=80');"></div>
+                    <div class="product-info">
+                        <h3>Jensiy Shim</h3>
+                        <p>Zamonaviy uslubda, qulay va shinam, har kuni kiyish uchun mos.</p>
+                        <div class="product-price">
+                            <span class="price">180,000 so'm</span>
+                            <a href="#" class="btn">Savatga</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Mahsulot 8 -->
+                <div class="product-card" data-category="pants">
+                    <div class="product-img" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNORA6MLMo3GuGZDftkIKtVMlLHw4xtEB1oQ&s');"></div>
+                    <div class="product-info">
+                        <h3>Sport Shim</h3>
+                        <p>Sport va dam olish uchun qulay va harakatni cheklamaydigan shim.</p>
+                        <div class="product-price">
+                            <span class="price">150,000 so'm</span>
+                            <a href="#" class="btn">Savatga</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Mahsulot 9 -->
+                <div class="product-card" data-category="pants">
+                    <div class="product-img" style="background-image: url('https://images.uzum.uz/d28rtuniub3br3213f80/t_product_540_high.jpg');"></div>
+                    <div class="product-info">
+                        <h3>Rasmiy Shim</h3>
+                        <p>Ofis va rasmiy tadbirlar uchun klassik uslubdagi shim.</p>
+                        <div class="product-price">
+                            <span class="price">200,000 so'm</span>
+                            <a href="#" class="btn">Savatga</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Mahsulot 10 -->
+                <div class="product-card" data-category="shoes">
+                    <div class="product-img" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnDoAVPjXJAV0q6cTeERvoeQaOYwTEfkhFcw&s');"></div>
+                    <div class="product-info">
+                        <h3>Charm Etik</h3>
+                        <p>Tabiiy charm, rasmiy va yarim-rasmiy kiyimlar bilan kombinatsiya qilish uchun.</p>
+                        <div class="product-price">
+                            <span class="price">350,000 so'm</span>
+                            <a href="#" class="btn">Savatga</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Mahsulot 11 -->
+                <div class="product-card" data-category="shoes">
+                    <div class="product-img" style="background-image: url('https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTglP0Iu5571ZFvCzKDZbdTpWcPA2Br8tXQCVsI4zk46Ldy1AWh4Ojb52oCd6gY5-LNM8flToGdnTj6RPcQlRnMpyXj3fZm8zl35cWL9LO1bXwEbP0Zfw&usqp=CAc);"></div>
+                    <div class="product-info">
+                        <h3>Jensiy Tufli</h3>
+                        <p>Kundalik kiyish uchun qulay va zamonaviy jensiy tufli.</p>
+                        <div class="product-price">
+                            <span class="price">280,000 so'm</span>
+                            <a href="#" class="btn">Savatga</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Mahsulot 12 -->
+                <div class="product-card" data-category="shoes">
+                    <div class="product-img" style="background-image: url('https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSjJqnOFtYs0GCfpzW2yXc-mGvbRc_Fy-gnkALbne9z0sOi66EzpGFvsus9CCPj_nfQsIl8tx0bqZFmWznZOrIUB0UcyDc7ttAwzVDUZRim9lbb7ZQz&usqp=CAc');"></div>
+                    <div class="product-info">
+                        <h3>Sport Krossovka</h3>
+                        <p>Sport va shaxsiy foydalanish uchun qulay va zamonaviy krossovka.</p>
+                        <div class="product-price">
+                            <span class="price">320,000 so'm</span>
+                            <a href="#" class="btn">Savatga</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Xususiyatlar bo'limi -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Bizning Afzalliklarimiz</h2>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Tez Yetkazib Berish</h3>
+                    <p>Toshkent bo'ylab 24 soat ichida, O'zbekiston bo'ylab 3 ish kuni ichida bepul yetkazib berish xizmati.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-undo-alt"></i>
+                    </div>
+                    <h3>Qaytarish Kafolati</h3>
+                    <p>Mahsulot sizga mos kelmasa, 30 kun ichida qaytarishingiz yoki almashtirishingiz mumkin.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Yuqori Sifat</h3>
+                    <p>Biz faqat eng yaxshi materiallardan tayyorlangan mahsulotlarni taklif qilamiz.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Mijozlar Xizmati</h3>
+                    <p>Har qanday savol va takliflar uchun doimiy ravishda mijozlar xizmati mavjud.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="logo" style="justify-content: flex-start; margin-bottom: 20px;">
+                        <div class="logo-icon">
+                            <div class="crown"></div>
+                        </div>
+                        <div class="logo-text">
+                            <h1 style="color: var(--light-color);">XON BOZOR</h1>
+                            <span style="color: #aaa;">Premium erkaklar do'koni</span>
+                        </div>
+                    </a>
+                    <p>Biz eng yaxshi sifat va zamonaviy uslubdagi erkaklar kiyimlarini taklif qilamiz. Sizning qulayligingiz va imidjingiz bizning ustuvor vazifamizdir.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Tez Havolalar</h3>
+                    <ul>
+                        <li><a href="#home">Bosh Sahifa</a></li>
+                        <li><a href="#products">Mahsulotlar</a></li>
+                        <li><a href="#features">Xizmatlar</a></li>
+                        <li><a href="#about">Biz Haqimizda</a></li>
+                        <li><a href="#contact">Aloqa</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Kontaktlar</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Toshkent sh., Yunusobod tumani</li>
+                        <li><i class="fas fa-phone"></i> +998 90 123 45 67</li>
+                        <li><i class="fas fa-envelope"></i> info@xonbozor.uz</li>
+                        <li><i class="fas fa-clock"></i> Dushanba - Shanba: 9:00 - 20:00</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Xon Bozor - Barcha huquqlar himoyalangan. Veb-sayt yaratuvchisi: <a href="#" style="color: var(--light-color); text-decoration: none;">Sizning Ismingiz</a></p>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        // Mahsulot kategoriyalari filtrlash
+        document.addEventListener('DOMContentLoaded', function() {
+            const categoryButtons = document.querySelectorAll('.category-btn');
+            const productCards = document.querySelectorAll('.product-card');
+            
+            categoryButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Barcha tugmalardan active klassini olib tashlash
+                    categoryButtons.forEach(btn => btn.classList.remove('active'));
+                    
+                    // Bosilgan tugmaga active klassini qo'shish
+                    this.classList.add('active');
+                    
+                    const category = this.getAttribute('data-category');
+                    
+                    // Mahsulotlarni filtrlash
+                    productCards.forEach(card => {
+                        if (category === 'all' || card.getAttribute('data-category') === category) {
+                            card.style.display = 'block';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+            
+            // Silliq skroll qilish navigatsiya uchun
+            document.querySelectorAll('nav a, .hero a').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
